@@ -1,0 +1,72 @@
+# Device Registry Management Page
+
+Here you can see all devices in the current namespace.
+
+Device Registry is also console "home" page. 
+
+## First Look
+
+As you sign in to Console, first you would see this
+
+[[https://github.com/slntopp/infinimesh-frontend-doc/blob/master/images/device-registry/initial.jpg|alt=initial]]
+
+1. Navigation: back and forward
+2. Current Namespace Selector. Since user default namespace is not made for devices, you won't be able to see and create any devices here.
+3. Device Registry - This Page
+4. See [Accounts]()
+5. See [Namespaces]()
+6. See [Account Management]()
+
+## Actual Devices Management
+
+[[https://github.com/slntopp/infinimesh-frontend-doc/blob/master/images/device-registry/selected.jpg|alt=selected]]
+
+Here you can see a bunch of devices. These are "TestFlight" namespace devices.
+At this page you can already perform some actions with this devices.
+
+### Context menu
+
+You can invoke context menu by right-clicking any device card.
+
+[[https://github.com/slntopp/infinimesh-frontend-doc/blob/master/images/device-registry/context-menu.jpg|alt=context_menu]]
+
+### Select
+
+As you can see at [**Mark 1**](#device-registry-management-page) device card is hovered, this means it's selected(So device under [**Mark 2**](#device-registry-management-page) is unselected).
+You would need to select devices to perform "batch" actions, such as enabling/disabling multiple devices([**Mark 3**](#device-registry-management-page)).
+
+You can select device by clicking Select option in context menu(see [Context-menu](#context-menu)) or performing `Win + Click` or `Cmd + Click` depending on your OS.
+
+Same for deselecting.
+
+You can select or deselect all devices in group or in registry by clicking on **Select** / **Deselect All** button.
+
+### Search
+
+You can serch through registry using search-bar on top of this page([**Mark 5**](#device-registry-management-page)).
+
+You can see prefix with selector here, possible options are:
+
+* Everywhere - Search through all of the fields described below (default) | Key: all
+* Names - Search through names | Key: name
+* IDs - Search through hex-ids | Key: id
+* Tags -  Filter devices containing given tag | Key: tags
+* Namespace - Yet useless | Key: namespace
+
+[[https://github.com/slntopp/infinimesh-frontend-doc/blob/master/images/device-registry/search.jpg|alt=search]]
+
+As you could see, every search mode has **key**.
+It's used to switch search mode by typing. For example, if you would type id:0xf into search-box, search mode will be automaticaly switched to IDs and you'll filter device containing 0xf in ID.
+
+### Group by tags
+
+In order to find devices faster, you could use **group by tags** functionality.
+Just toogle **group by tags** switch([**Mark 6**](#device-registry-management-page)) and you'll get your device grouped:
+
+[[https://github.com/slntopp/infinimesh-frontend-doc/blob/master/images/device-registry/grouped.jpg|alt=grouped]]
+
+* Click on **Whole Registry** switch(**Mark 1**) to stop grouping by tags.
+
+* Click on tag name to expand
+
+* Click **Select All** button(**Mark 2**) to select all devices in current tag group.

@@ -70,3 +70,6 @@ Just toogle **group by tags** switch([**Mark 6**](#device-registry-management-pa
 * Click on tag name to expand
 
 * Click **Select All** button(**Mark 2**) to select all devices in current tag group.
+
+> You can also enter group by tag mode and focus on particular tag by clicking on it in **Tags** row inside device card
+

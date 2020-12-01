@@ -1,4 +1,4 @@
-# Device Registry Management Page
+# Device Registry Management
 
 Here you can see all devices in the current namespace.
 

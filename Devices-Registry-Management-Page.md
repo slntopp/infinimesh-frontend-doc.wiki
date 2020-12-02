@@ -24,6 +24,8 @@ As you sign in to Console, first you would see this
 Here you can see a bunch of devices. These are "TestFlight" namespace devices.
 At this page you can already perform some actions with this devices.
 
+> Clicking on any of these cards will lead you to [**Device Management Page**](https://github.com/slntopp/infinimesh-frontend-doc/wiki/Device-Management-Page)
+
 ### Context menu
 
 You can invoke context menu by right-clicking any device card.

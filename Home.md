@@ -1,4 +1,4 @@
-Welcome to the infinimesh-frontend-doc wiki!
+# Welcome to the Infinimesh Frontend Wiki
 
 ## Contents
 

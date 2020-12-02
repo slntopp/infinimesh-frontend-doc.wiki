@@ -75,3 +75,16 @@ Just toogle **group by tags** switch([**Mark 6**](#device-registry-management-pa
 
 > You can also enter group by tag mode and focus on particular tag by clicking on it in **Tags** row inside device card
 
+### Create new Device
+
+If current namespace is not the user default one, you can create a new device by clicking on **Add** button([**Mark 4**](#actual-devices-management))
+
+This show you **Device Creation Drawer**:
+
+[[https://github.com/slntopp/infinimesh-frontend-doc/blob/master/images/device-registry/create-device-drawer.jpg|alt=create]]
+
+> **Mark 3**: Specify some tags to make it able to search, sort and group devices easier. (See: [Group by tags](#group-by-tags)) 
+
+You would need to upload **unique** certificate in order to subscribe to your device MQTT messages.
+You can do it either by clicking on **Mark 2** to upload `.crt` file or switching to `Paste` mode via **Mark 1** to paste your certificate from clipboard.
+

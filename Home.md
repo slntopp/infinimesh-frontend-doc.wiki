@@ -8,5 +8,5 @@ Here you find some notes about infinimesh console usage and navigation
     1. [Device Management](https://github.com/slntopp/infinimesh-frontend-doc/wiki/Device-Management-Page)
 2. [Accounts Management](https://github.com/slntopp/infinimesh-frontend-doc/wiki/Accounts-Management-Page)
 3. [Namespaces Management](https://github.com/slntopp/infinimesh-frontend-doc/wiki/Namespaces-Management-Page)
-4. [Current User Account management]()
+4. [Current User Account Management](https://github.com/slntopp/infinimesh-frontend-doc/wiki/Current-User-Management)
 5. [Common tweaks]()

@@ -6,7 +6,7 @@ Here you find some notes about infinimesh console usage and navigation
 
 1. [Devices Registry Management](https://github.com/slntopp/infinimesh-frontend-doc/wiki/Devices-Registry-Management-Page)
     1. [Device Management](https://github.com/slntopp/infinimesh-frontend-doc/wiki/Device-Management-Page)
-2. [Accounts Management](https://github.com/slntopp/infinimesh-frontend-doc/wiki/Accounts-Registry-Management-Page)
+2. [Accounts Management](https://github.com/slntopp/infinimesh-frontend-doc/wiki/Accounts-Management-Page)
 3. [Namespaces Management]()
 4. [Current User Account management]()
 5. [Common tweaks]()

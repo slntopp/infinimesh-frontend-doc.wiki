@@ -16,3 +16,4 @@ infinimesh Console currently has only three common color schemes:
 2. Dark Blue(Night)
 3. Black and White
 
+[[https://github.com/slntopp/infinimesh-frontend-doc/blob/master/images/miscellaneous/themes-selector.jpg|alt=themes-selector]]

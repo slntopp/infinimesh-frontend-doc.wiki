@@ -20,7 +20,7 @@ What's more complicated, that's these rows can have various states:
 2. Editable **Mark 2**
 3. Expanded **Mark 3**
 
-## Default Mode 
+## Default Mode
 
 In this mode you can just enter [**Edit mode**](#edit-mode)(**Mark 7**) and Delete(**Mark 8**) Namespace
 

@@ -14,11 +14,10 @@ Is consists of 5 columns:
  4. Type (User, Admin or Root)
  5. State - enabled(green) or disabled(red)
  6. Actions Button
-    By clicking on it you would get a Context Menu, where you can [**Reset Password**](), toogle(enable/disable) and delete account
+    By clicking on it you would get a Context Menu, where you can [**Reset Password**](https://github.com/slntopp/infinimesh-frontend-doc/wiki/Miscellaneous#reset-password), toogle(enable/disable) and delete account
 
 ## Create Account
 
 On top of the page, you can see [**Create Account**](#create-account) button, by clicking on it, you would get a drawer open:
 
 [[https://github.com/slntopp/infinimesh-frontend-doc/blob/master/images/accounts/create-account-drawer.jpg|alt=create]]
-

@@ -38,4 +38,3 @@ Same for **Desired**(**Mark 4**) and **Marks 5 and 6** for desired state version
 By clicking on **Edit** button(**Mark 7**) - you enter **Desired** state edit mode(JSON editor - **Mark 1** below) - this is the data to be sent to the device.
 
 [[https://github.com/slntopp/infinimesh-frontend-doc/blob/master/images/device/state-edit-mode.jpg|alt=state_edit_mode]]
-

@@ -2,7 +2,7 @@
 
 Here you can see all devices in the current namespace.
 
-Device Registry is also console "home" page. 
+Device Registry is also console "home" page.
 
 ## First Look
 
@@ -13,9 +13,9 @@ As you sign in to Console, first you would see this
 1. Navigation: back and forward
 2. Current Namespace Selector. Since user default namespace is not made for devices, you won't be able to see and create any devices here.
 3. Device Registry - This Page
-4. See [Accounts]()
-5. See [Namespaces]()
-6. See [Account Management]()
+4. See [Accounts](https://github.com/slntopp/infinimesh-frontend-doc/wiki/Accounts-Management-Page)
+5. See [Namespaces](https://github.com/slntopp/infinimesh-frontend-doc/wiki/Namespaces-Management-Page)
+6. See [Account Management](https://github.com/slntopp/infinimesh-frontend-doc/wiki/Current-User-Management)
 
 ## Actual Devices Management
 
@@ -83,8 +83,7 @@ This show you **Device Creation Drawer**:
 
 [[https://github.com/slntopp/infinimesh-frontend-doc/blob/master/images/device-registry/create-device-drawer.jpg|alt=create]]
 
-> **Mark 3**: Specify some tags to make it able to search, sort and group devices easier. (See: [Group by tags](#group-by-tags)) 
+> **Mark 3**: Specify some tags to make it able to search, sort and group devices easier. (See: [Group by tags](#group-by-tags))
 
 You would need to upload **unique** certificate in order to subscribe to your device MQTT messages.
 You can do it either by clicking on **Mark 2** to upload `.crt` file or switching to `Paste` mode via **Mark 1** to paste your certificate from clipboard.
-
